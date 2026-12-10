@@ -27,7 +27,7 @@
   "license": "ISC",
   "dependencies": {
     "kafkajs": "^2.2.4",
-    "mysql2": "^3.9.2"
+    "mysql2": "^3.26.1"
   },
   "devDependencies": {
     "jest": "^29.7.0",
